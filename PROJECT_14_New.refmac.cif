@@ -1,0 +1,143 @@
+data_New[New]
+_entry.id                     New
+_diffrn.id                    New
+_audit.creation_date          2025-04-27T14:39:31+05:30
+_software.classification      refinement
+_software.contact_author      'Garib N. Murshudov'
+_software.contact_author_email garib@mrc-lmb.cam.ac.uk
+_software.description '(un)restrained refinement or idealisation of macromolecularstructures'
+_software.name       refmac
+_software.version 'refmac_5.8.0430  24/04/2001'
+
+_computing.structure_refinement 'REFMAC 5.8.0430'
+
+_refine.ls_matrix_type '  Method of minimisation  : Sparse Matrix '
+ 
+_refine.B_iso_mean            16.524
+_refine.aniso_B[1][1]          0.003
+_refine.aniso_B[2][2]         -0.003
+_refine.aniso_B[3][3]         -0.001
+_refine.aniso_B[1][2]          0.000
+_refine.aniso_B[1][3]          0.005
+_refine.aniso_B[2][3]         -0.000
+ 
+_refine.solvent_model_details        'MASK BULK SOLVENT'
+_refine.solvent_vdw_probe_radii            1.200
+_refine.solvent_ion_probe_radii            0.800
+_refine.solvent_shrinkage_radii            0.800
+ 
+_refine.ls_d_res_high                       1.335
+_refine.ls_d_res_low                       27.512
+_refine.ls_number_reflns_R_work              38737
+_refine.ls_number_reflns_R_free               2050
+_refine.ls_number_reflns_obs                 40787
+_refine.ls_R_factor_R_work                  0.2752
+_refine.ls_R_factor_R_free                  0.3031
+_refine.ls_R_factor_R_all                    0.277
+_refine.ls_wR_factor_R_work                  0.275
+_refine.ls_wR_factor_R_free                  0.306
+_refine.ls_percent_reflns_obs               90.862
+_refine.ls_percent_reflns_R_free             5.026
+_refine.correlation_coeff_Fo_to_Fc        0.914
+_refine.correlation_coeff_Fo_to_Fc_free      0.889
+_refine.pdbx_overall_ESU_R      0.099
+_refine.pdbx_overall_ESU_R_Free                   0.097
+_refine.pdbx_overall_ESU_ML                      0.081
+_refine.pdbx_overall_ESU_B                       2.007
+ 
+loop_
+    _refine_ls_shell.pdbx_total_number_of_bins_used
+    _refine_ls_shell.d_res_low
+    _refine_ls_shell.d_res_high
+    _refine_ls_shell.number_reflns_all
+    _refine_ls_shell.percent_reflns_obs
+    _refine_ls_shell.number_reflns_R_work
+    _refine_ls_shell.R_factor_R_work
+    _refine_ls_shell.R_factor_R_all
+    _refine_ls_shell.number_reflns_R_free
+    _refine_ls_shell.R_factor_R_free
+    _refine_ls_shell.wR_factor_R_work
+
+      20    1.370     1.335     3339   55.496     1773    0.389     0.388       80    0.377     0.354 
+      20    1.407     1.370     3196   94.775     2882    0.347     0.346      147    0.334     0.324 
+      20    1.448     1.407     3157   95.724     2874    0.308     0.310      148    0.353     0.282 
+      20    1.492     1.448     2998   95.497     2739    0.293     0.294      124    0.312     0.267 
+      20    1.541     1.492     2947   95.419     2663    0.299     0.303      149    0.369     0.271 
+      20    1.595     1.541     2872   94.951     2594    0.277     0.279      133    0.326     0.249 
+      20    1.655     1.595     2744   95.007     2501    0.273     0.274      106    0.296     0.247 
+      20    1.723     1.655     2642   94.474     2368    0.281     0.284      128    0.344     0.251 
+      20    1.799     1.723     2543   94.259     2262    0.267     0.267      135    0.263     0.241 
+      20    1.886     1.799     2428   94.605     2183    0.272     0.272      114    0.276     0.253 
+      20    1.988     1.886     2328   93.600     2093    0.271     0.271       86    0.279     0.256 
+      20    2.108     1.988     2195   93.759     1966    0.267     0.268       92    0.284     0.261 
+      20    2.252     2.108     2055   93.479     1807    0.270     0.273      114    0.317     0.264 
+      20    2.431     2.252     1914   92.685     1668    0.267     0.269      106    0.301     0.271 
+      20    2.661     2.431     1767   92.360     1543    0.266     0.269       89    0.331     0.279 
+      20    2.972     2.661     1620   91.049     1374    0.285     0.288      101    0.335     0.299 
+      20    3.425     2.972     1433   90.579     1228    0.280     0.280       70    0.281     0.300 
+      20    4.179     3.425     1187   89.132      982    0.235     0.234       76    0.221     0.262 
+      20    5.842     4.179      956   87.762      800    0.241     0.245       39    0.359     0.283 
+      20   27.512     5.842      563   79.751      436    0.311     0.312       13    0.360     0.383 
+
+_cell.length_a         27.290
+_cell.length_b         62.150
+_cell.length_c         59.190
+_cell.angle_alpha      90.000
+_cell.angle_beta       91.200
+_cell.angle_gamma      90.000
+
+loop_
+     _atom_type.symbol
+     _atom_type.scat_Cromer_Mann_a1
+     _atom_type.scat_Cromer_Mann_b1
+     _atom_type.scat_Cromer_Mann_a2
+     _atom_type.scat_Cromer_Mann_b2
+     _atom_type.scat_Cromer_Mann_a3
+     _atom_type.scat_Cromer_Mann_b3
+     _atom_type.scat_Cromer_Mann_a4
+     _atom_type.scat_Cromer_Mann_b4
+     _atom_type.scat_Cromer_Mann_c
+N     12.222   0.006   3.135   9.893   2.014  28.997   1.167   0.583 -11.538
+C      2.310  20.844   1.020  10.208   1.589   0.569   0.865  51.651   0.216
+O      3.049  13.277   2.287   5.701   1.546   0.324   0.867  32.909   0.251
+H      0.493  10.511   0.323  26.126   0.140   3.142   0.041  57.800   0.003
+S      6.905   1.468   5.203  22.215   1.438   0.254   1.586  56.172   1.026
+I     20.147   4.347  18.995   0.381   7.514  27.766   2.273  66.878   3.654
+CL    11.460   0.010   7.196   1.166   6.255  18.519   1.645  47.778  -9.370
+NA     4.766   3.285   3.176   8.842   1.268   0.314   1.114 129.424   0.724
+ 
+loop_
+    _refine_ls_restr.type
+    _refine_ls_restr.number
+    _refine_ls_restr.dev_ideal
+    _refine_ls_restr.dev_ideal_target
+r_bond_refined_d                  2042    0.008    0.012
+r_bond_other_d                    1876    0.001    0.016
+r_angle_refined_deg               2762    1.767    1.774
+r_angle_other_deg                 4272    0.629    1.792
+r_dihedral_angle_1_deg             256    7.979    5.000
+r_dihedral_angle_2_deg              22    6.450    5.000
+r_dihedral_angle_3_deg             332   13.995   10.000
+r_dihedral_angle_6_deg             100   13.833   10.000
+r_chiral_restr                     288    0.090    0.200
+r_gen_planes_refined              2616    0.009    0.020
+r_gen_planes_other                 560    0.001    0.020
+r_nbd_refined                      506    0.258    0.200
+r_symmetry_nbd_other              1898    0.216    0.200
+r_nbtor_refined                   1039    0.188    0.200
+r_symmetry_nbtor_other            1086    0.082    0.200
+r_xyhbond_nbd_refined               53    0.492    0.200
+r_symmetry_xyhbond_nbd_other         1    0.005    0.200
+r_symmetry_nbd_refined              49    0.297    0.200
+r_nbd_other                        110    0.257    0.200
+r_symmetry_xyhbond_nbd_refined       4    0.336    0.200
+r_mcbond_it                       1030    1.546    1.511
+r_mcbond_other                    1030    1.534    1.511
+r_mcangle_it                      1284    2.486    2.710
+r_mcangle_other                   1285    2.485    2.713
+r_scbond_it                       1012    2.207    1.795
+r_scbond_other                    1013    2.206    1.798
+r_scangle_it                      1478    3.558    3.165
+r_scangle_other                   1479    3.556    3.168
+r_lrange_it                       2471    5.493   21.350
+r_lrange_other                    2472    5.492   21.356
